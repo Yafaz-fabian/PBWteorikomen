@@ -1,6 +1,7 @@
 Menambahkan Fitur Komentar
 
-![Uploading image.png…]()
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/1f3058ef-de1b-48cf-a596-decb930a0d86" />
+
 
 
 
