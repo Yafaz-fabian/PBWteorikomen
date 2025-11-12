@@ -18,12 +18,17 @@
     </style>
 </head>
 <body>
-    <header class="navbar">
-        <div class="nav-container">
-            <a href="{{ url('/') }}">Portal Berita</a>
-            <a href="{{ route('category.index') }}">Kategori</a>
-        </div>
-    </header>
+<header class="navbar">
+    <div class="nav-container">
+        <a href="{{ url('/') }}">Portal Berita</a>
+        <a href="{{ route('category.index') }}">Kategori</a>
+        
+        {{-- TAMBAHKAN INI --}}
+        <a href="{{ route('admin.komentar.index') }}" style="margin-left: 30px; color: #ffeb3b;">Admin Komentar</a> 
+        {{-- ATAU SESUAIKAN STYLE --}}
+        
+    </div>
+</header>
 
     <div class="container">
         {{-- Area ini akan diisi oleh konten dari setiap halaman yang extends layout ini --}}
